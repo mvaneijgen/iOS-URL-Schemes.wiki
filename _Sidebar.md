@@ -2,5 +2,4 @@ Some of the actions listed MAY be for jailbroken Apps as I took most of these fr
 
 Some actions will not run unless ran within the notification center (today widget)
  
-
 It's incomplete and others may wish to add to this
